@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #f4f7f5;
+  --color-surface: #ffffff;
+  --color-line: #dce4dd;
+  --color-line-strong: #c2cec4;
+
+  --color-ink: #111c16;
+  --color-ink-muted: #45584c;
+  --color-ink-subtle: #64766b;
+
+  --color-forest-950: #052e16;
+  --color-forest-900: #14532d;
+  --color-forest-800: #166534;
+  --color-forest-700: #15803d;
+  --color-forest-600: #1f7a4c;
+  --color-forest-100: #e7f0ea;
+  --color-forest-50: #f2f7f3;
+
+  --color-risk-700: #9a3412;
+  --color-risk-600: #b45309;
+  --color-risk-100: #fcedea;
+  --color-risk-50: #fdf5f2;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom crisp scrollbars for wide data tables and code formulas */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #edf2ee;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #becbc0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #98ab9b;
+}

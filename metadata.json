@@ -1,0 +1,6 @@
+{
+  "name": "CreditRisk BI — Credit Card Default Analysis",
+  "description": "University Business Intelligence dashboard analyzing credit card default rates and risk factors with a complete Google Data Studio (Looker Studio) recreation blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

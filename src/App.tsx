@@ -41,9 +41,7 @@ const DATASETS: Record<
   },
 };
 
-const TABS: Array<{ id: TabId; label: string }> = [
-  { id: "overview", label: "Overview" },
-];
+const TABS: Array<{ id: TabId; label: string }> = [];
 
 export function App() {
   const [activeTab, setActiveTab] = useState<TabId>("overview");
@@ -188,30 +186,6 @@ export function App() {
               CreditRisk BI
             </span>
           </div>
-
-          {/* Zone 2: Single-line navigation tabs */}
-          <nav
-            aria-label="Dashboard sections"
-            className="hidden items-center gap-1 md:flex"
-          >
-            {TABS.map((tab) => {
-              const active = activeTab === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  type="button"
-                  onClick={() => setActiveTab(tab.id)}
-                  className={`relative cursor-pointer rounded-md px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 ${
-                    active
-                      ? "bg-forest-50 text-forest-900"
-                      : "text-ink-muted hover:bg-canvas hover:text-ink"
-                  }`}
-                >
-                  {tab.label}
-                </button>
-              );
-            })}
-          </nav>
         </div>
 
         {/* Compact mobile tab strip */}
